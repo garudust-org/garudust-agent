@@ -46,7 +46,7 @@ pub fn default_model(provider: &str) -> &'static str {
         "xai" => "grok-2-latest",
         "together" => "meta-llama/Llama-3.3-70B-Instruct-Turbo",
         "perplexity" => "sonar",
-        "cohere" => "command-r-plus",
+        "cohere" => "command-a-03-2025",
         "nvidia" => "meta/llama-3.3-70b-instruct",
         "cerebras" => "llama-3.3-70b",
         _ => "",

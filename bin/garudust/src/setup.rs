@@ -300,6 +300,7 @@ pub async fn run() -> anyhow::Result<()> {
             "gemini" => "gemini-2.5-flash",
             "openai" => "gpt-4o-mini",
             "thaillm" => "typhoon-s-thaillm-8b-instruct",
+            "cohere" => "command-a-03-2025",
             _ => "",
         }
     };

@@ -148,7 +148,7 @@ fn lookup(model: &str) -> Option<ModelPrice> {
             output_per_m: 1.00,
         }
     // Cohere Command
-    } else if name.starts_with("command-r-plus") {
+    } else if name.starts_with("command-a") || name.starts_with("command-r-plus") {
         ModelPrice {
             input_per_m: 2.50,
             output_per_m: 10.00,
@@ -291,6 +291,7 @@ mod tests {
             "sonar-pro",
             "sonar-reasoning",
             "sonar",
+            "command-a-03-2025",
             "command-r-plus",
             "command-r-08-2024",
             "qwen-max",
