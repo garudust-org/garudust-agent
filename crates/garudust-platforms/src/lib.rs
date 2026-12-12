@@ -32,6 +32,9 @@
 //! }
 //! ```
 
+// matrix-sdk 0.20's `Client::sync` future exceeds Rust's default recursion limit of 128.
+#![recursion_limit = "256"]
+
 #[cfg(feature = "telegram")]
 pub mod telegram;
 
