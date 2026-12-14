@@ -111,7 +111,7 @@ rmcp = { version = "3", features = [
 
 # Hot-reload
 arc-swap = "1"
-notify   = { version = "8", features = ["macos_fsevent"] }
+notify   = { version = "9", features = ["macos_fsevent"] }
 
 # Rate limiting
 tower_governor = { version = "0.8", features = ["axum"] }
