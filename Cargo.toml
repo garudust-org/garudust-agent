@@ -78,7 +78,7 @@ hex       = "0.4"
 jsonschema = { version = "0.61", default-features = false }
 
 # Filesystem utilities
-walkdir      = "2"
+walkdir      = "3"
 globset      = "0.4"
 tempfile     = "3"
 lopdf        = "0.47"
