@@ -127,6 +127,9 @@ impl PlatformAdapter for MatrixAdapter {
     async fn start(&self, handler: Arc<dyn MessageHandler>) -> Result<(), PlatformError> {
         // matrix-sdk 0.20 uses reqwest 0.13 with `rustls-no-provider` when
         // `rustls-aws-lc-rs` is disabled; install the `ring` provider once.
+        // Kept on `ring` (deprecated in rustls 0.23.48 for lacking PQC) so the
+        // workspace stays on a single crypto provider without pulling aws-lc-sys.
+        #[allow(deprecated)]
         let _ = rustls::crypto::ring::default_provider().install_default();
 
         let client = Client::builder()
@@ -270,6 +273,7 @@ impl PlatformAdapter for MatrixAdapter {
 mod tests {
     #[test]
     fn ring_crypto_provider_installs() {
+        #[allow(deprecated)]
         let _ = rustls::crypto::ring::default_provider().install_default();
         assert!(rustls::crypto::CryptoProvider::get_default().is_some());
     }
